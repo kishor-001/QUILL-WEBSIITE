@@ -1,0 +1,41 @@
+/* LG -Small Laptops: 1024px - 1280px  */
+
+@media (max-width: 72rem){
+    /* 1150px / 16px = 72rem */
+    /* 72 X 16px = 1150px */
+
+    html{
+        font-size: 56.25%;
+        /* 9px /16px = 56.25 */
+    }
+
+    .features-grid-container {
+        column-gap: 2rem;
+    }
+
+    .cta-section{
+        margin-bottom: 20rem;
+    }
+}
+
+@media (max-width: 51rem){
+
+
+    /* 815px / 16px = 51rem */
+    /*  51rem X 16px = 815px*/
+
+    html{
+        font-size: 56.25%;
+    }
+}
+
+
+
+@media (max-width: 43rem){
+    /* 680px /16px = 43rem */
+    /* 43rem X 16 = 680px */
+
+    html{
+        font-size: 50%;
+    }
+}
